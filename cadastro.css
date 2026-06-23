@@ -1,0 +1,315 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --verde: #2ecc71;
+    --verde-escuro: #27ae60;
+    --fundo: #0d1a12;
+    --texto: #e8f5ee;
+    --cinza: #8fb8a0;
+    --borda: rgba(46, 204, 113, 0.2);
+    --erro: #e74c3c;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--fundo);
+    color: var(--texto);
+    min-height: 100vh;
+}
+
+/* Cabeçalho */
+header {
+    padding: 20px 32px;
+    border-bottom: 1px solid var(--borda);
+}
+
+.logo img {
+    height: 36px;
+    filter: brightness(0) invert(1);
+}
+
+/* Layout */
+main {
+    min-height: calc(100vh - 78px);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+/* Painel esquerdo */
+.panel-left {
+    padding: 70px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border-right: 1px solid var(--borda);
+}
+
+.panel-tag {
+    color: var(--verde);
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.panel-title {
+    font-family: 'Outfit', sans-serif;
+    font-size: 48px;
+    line-height: 1.1;
+    margin-bottom: 25px;
+}
+
+.panel-title em {
+    color: var(--verde);
+    font-style: normal;
+}
+
+.benefits {
+    list-style: none;
+}
+
+.benefits li {
+    color: var(--cinza);
+    margin-bottom: 14px;
+    font-size: 15px;
+}
+
+/* Painel direito */
+.panel-right {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+}
+
+.form-card {
+    width: 100%;
+    max-width: 440px;
+    padding: 40px;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid var(--borda);
+    border-radius: 18px;
+}
+
+.form-card-title {
+    font-family: 'Outfit', sans-serif;
+    font-size: 24px;
+    margin-bottom: 8px;
+}
+
+.form-card-sub {
+    color: var(--cinza);
+    font-size: 14px;
+    margin-bottom: 28px;
+}
+
+a {
+    color: var(--verde);
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Erro */
+.alert-error {
+    background: rgba(231, 76, 60, 0.15);
+    border: 1px solid var(--erro);
+    color: #f5b7b1;
+    padding: 12px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+/* Etapas */
+.step-indicator {
+    display: flex;
+    align-items: center;
+    margin-bottom: 28px;
+}
+
+.step {
+    color: var(--cinza);
+    font-size: 12px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.step.active,
+.step.done {
+    color: var(--verde);
+}
+
+.step-num {
+    width: 24px;
+    height: 24px;
+    border: 1px solid currentColor;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.step.active .step-num,
+.step.done .step-num {
+    background: var(--verde);
+    color: #000;
+}
+
+.step-connector {
+    width: 30px;
+    height: 1px;
+    background: var(--borda);
+    margin: 0 8px;
+}
+
+/* Formulário */
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.field {
+    margin-bottom: 18px;
+}
+
+.field label {
+    display: block;
+    color: var(--cinza);
+    font-size: 13px;
+    margin-bottom: 6px;
+}
+
+.req {
+    color: var(--verde);
+}
+
+.field input,
+.field select {
+    width: 100%;
+    padding: 12px 14px;
+    border-radius: 10px;
+    border: 1px solid var(--borda);
+    background: rgba(255, 255, 255, 0.06);
+    color: var(--texto);
+    outline: none;
+}
+
+.field input:focus,
+.field select:focus {
+    border-color: var(--verde);
+}
+
+.field-error {
+    display: none;
+    color: var(--erro);
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.field.invalid input,
+.field.invalid select {
+    border-color: var(--erro);
+}
+
+.field.invalid .field-error {
+    display: block;
+}
+
+/* Checkbox */
+.field-check {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 18px;
+    color: var(--cinza);
+    font-size: 13px;
+}
+
+.field-check input {
+    accent-color: var(--verde);
+}
+
+/* Botões */
+.form-actions {
+    display: flex;
+    gap: 12px;
+}
+
+.btn-submit,
+.btn-secondary {
+    border: none;
+    border-radius: 10px;
+    padding: 14px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn-submit {
+    flex: 2;
+    background: var(--verde);
+    color: white;
+}
+
+.btn-submit:hover {
+    background: var(--verde-escuro);
+}
+
+.btn-secondary {
+    flex: 1;
+    background: rgba(255, 255, 255, 0.06);
+    color: var(--cinza);
+    border: 1px solid var(--borda);
+}
+
+.btn-secondary:hover {
+    color: var(--texto);
+}
+
+/* Força da senha */
+.strength-bar {
+    display: flex;
+    gap: 4px;
+    margin-top: 8px;
+}
+
+.strength-bar span {
+    flex: 1;
+    height: 4px;
+    background: rgba(255, 255, 255, 0.12);
+    border-radius: 5px;
+}
+
+.strength-label {
+    font-size: 12px;
+    color: var(--cinza);
+}
+
+/* Responsivo */
+@media (max-width: 900px) {
+    main {
+        grid-template-columns: 1fr;
+    }
+
+    .panel-left {
+        display: none;
+    }
+
+    .panel-right {
+        padding: 25px;
+    }
+
+    .form-card {
+        padding: 28px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+}

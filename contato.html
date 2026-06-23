@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biotech | Fale Conosco</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="contato.css">
+</head>
+<body>
+    <header role="banner">
+        <nav class="nav-container" aria-label="Navegação principal">
+            <a href="layout.html" class="logo" aria-label="Biotech — Ir para o início">
+                <img src="logo2 (1).png" alt="Logotipo Biotech">
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-controls="navLinks" aria-expanded="false" aria-label="Abrir menu de navegação">
+                <span class="hamburger-bar"></span>
+                <span class="hamburger-bar"></span>
+                <span class="hamburger-bar"></span>
+            </button>
+            <div class="nav-links" id="navLinks" role="list">
+                <a href="layout.html" role="listitem">Início</a>
+                <a href="login.html" role="listitem">Login</a>
+                <a href="layout.html" role="listitem">Soluções</a>
+                <a href="sobre.html" role="listitem">Sobre</a>
+                <a href="contato.html" class="btn-contato active" role="listitem">Fale Conosco</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-hero" aria-labelledby="pageHeroHeading">
+            <svg class="hero-svg-bg" viewBox="0 0 800 400" aria-hidden="true" focusable="false">
+                <ellipse cx="680" cy="80" rx="300" ry="200" fill="rgba(46,204,113,0.07)" />
+                <ellipse cx="120" cy="350" rx="240" ry="160" fill="rgba(243,156,18,0.05)" />
+            </svg>
+            <div class="page-hero-content">
+                <span class="hero-label" aria-hidden="true">CENTRAL DE ATENDIMENTO</span>
+                <h1 id="pageHeroHeading">Fale com a<br><em>nossa equipe</em></h1>
+                <p>Estamos prontos para responder suas dúvidas, agendar uma demonstração ou apresentar a solução ideal para sua propriedade.</p>
+            </div>
+        </section>
+
+        <section class="contact-body" aria-labelledby="contactHeading">
+            <h2 id="contactHeading" class="sr-only">Formulário de contato e informações</h2>
+            <div class="contact-grid">
+                <aside class="contact-info" aria-label="Informações de contato">
+                    <div class="info-block">
+                        <span class="section-tag" aria-hidden="true">ENTRE EM CONTATO</span>
+                        <h3>Prefere nos chamar diretamente?</h3>
+                        <p>Nossa equipe de especialistas está disponível de segunda a sexta, das 8h às 18h. No chat, respondemos em até 2 minutos.</p>
+                    </div>
+                    <ul class="contact-channels" role="list">
+                        <li class="channel-item" role="listitem">
+                            <div class="channel-icon channel-icon--green" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.124 1.534 5.854L0 24l6.29-1.508A11.933 11.933 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.89 0-3.655-.495-5.19-1.362l-.372-.22-3.735.896.942-3.63-.244-.386A9.962 9.962 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+                            </div>
+                            <div class="channel-text">
+                                <span class="channel-label">WhatsApp</span>
+                                <a href="https://wa.me/5511999999999" class="channel-value" target="_blank" rel="noopener noreferrer">+55 (21) 9 9999-9999</a>
+                            </div>
+                        </li>
+                        <li class="channel-item" role="listitem">
+                            <div class="channel-icon channel-icon--amber" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                            </div>
+                            <div class="channel-text">
+                                <span class="channel-label">E-mail</span>
+                                <a href="mailto:contato@biotech.agr.br" class="channel-value">contato@biotech.agr.br</a>
+                            </div>
+                        </li>
+                        <li class="channel-item" role="listitem">
+                            <div class="channel-icon channel-icon--green" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2A19.79 19.79 0 0 1 2.09 4.18 2 2 0 0 1 4.07 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            </div>
+                            <div class="channel-text">
+                                <span class="channel-label">Telefone</span>
+                                <a href="tel:+552140042929" class="channel-value">(21) 4004-2929</a>
+                            </div>
+                        </li>
+                        <li class="channel-item" role="listitem">
+                            <div class="channel-icon channel-icon--amber" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            </div>
+                            <div class="channel-text">
+                                <span class="channel-label">Endereço</span>
+                                <span class="channel-value">Av.....</span>
+                            </div>
+                        </li>
+                    </ul>
+                    <div class="hours-card" aria-label="Horário de atendimento">
+                        <div class="hours-header">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                            <span>Horário de Atendimento</span>
+                        </div>
+                        <ul class="hours-list" role="list">
+                            <li><span>Seg – Sex</span><strong>08h às 18h</strong></li>
+                            <li><span>Sábado</span><strong>09h às 13h</strong></li>
+                            <li><span>Chat online</span><strong>24 / 7</strong></li>
+                        </ul>
+                    </div>
+                </aside>
+
+                <div class="contact-form-wrap">
+                    <div class="form-header">
+                        <span class="section-tag" aria-hidden="true">FORMULÁRIO</span>
+                        <h3>Envie sua mensagem</h3>
+                        <p>Preencha os campos abaixo e retornaremos em até 24 horas úteis.</p>
+                    </div>
+                    <form class="contact-form" id="contactForm" novalidate aria-label="Formulário de contato">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="nome">Nome completo <span aria-hidden="true">*</span></label>
+                                <input type="text" id="nome" name="nome" placeholder="João da Silva" required autocomplete="name" aria-required="true">
+                                <span class="field-error" id="nomeError" role="alert" aria-live="polite"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="empresa">Propriedade / Empresa</label>
+                                <input type="text" id="empresa" name="empresa" placeholder="Fazenda São Jorge Ltda." autocomplete="organization">
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">E-mail <span aria-hidden="true">*</span></label>
+                                <input type="email" id="email" name="email" placeholder="joao@fazenda.com.br" required autocomplete="email" aria-required="true">
+                                <span class="field-error" id="emailError" role="alert" aria-live="polite"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="telefone">Telefone / WhatsApp</label>
+                                <input type="tel" id="telefone" name="telefone" placeholder="(11) 9 9999-9999" autocomplete="tel">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="assunto">Assunto <span aria-hidden="true">*</span></label>
+                            <select id="assunto" name="assunto" required aria-required="true">
+                                <option value="" disabled selected>Selecione um assunto</option>
+                                <option value="demo">Solicitar demonstração gratuita</option>
+                                <option value="preco">Informações sobre planos e preços</option>
+                                <option value="suporte">Suporte técnico</option>
+                                <option value="parceria">Proposta de parceria</option>
+                                <option value="outro">Outro assunto</option>
+                            </select>
+                            <span class="field-error" id="assuntoError" role="alert" aria-live="polite"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="mensagem">Mensagem <span aria-hidden="true">*</span></label>
+                            <textarea id="mensagem" name="mensagem" rows="5" placeholder="Conte um pouco sobre sua propriedade e como podemos ajudar..." required aria-required="true"></textarea>
+                            <span class="field-error" id="mensagemError" role="alert" aria-live="polite"></span>
+                        </div>
+                        <div class="form-check">
+                            <input type="checkbox" id="lgpd" name="lgpd" required aria-required="true">
+                            <label for="lgpd">Li e concordo com a <a href="#" class="form-link">Política de Privacidade</a> e autorizo o uso dos meus dados para contato.</label>
+                        </div>
+                        <button type="submit" class="btn-submit" id="submitBtn">
+                            <span class="btn-text">Enviar Mensagem</span>
+                            <svg class="btn-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                            <span class="btn-spinner" aria-hidden="true"></span>
+                        </button>
+                    </form>
+                    <div class="form-success" id="formSuccess" aria-live="polite" role="status" hidden>
+                        <div class="success-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                        </div>
+                        <h4>Mensagem enviada com sucesso!</h4>
+                        <p>Nossa equipe entrará em contato em até 24 horas úteis. Fique de olho no seu e-mail.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="faq-section" aria-labelledby="faqHeading">
+            <header class="section-header">
+                <span class="section-tag" aria-hidden="true">DÚVIDAS FREQUENTES</span>
+                <h2 id="faqHeading">Perguntas Rápidas</h2>
+                <div class="section-underline" aria-hidden="true"></div>
+            </header>
+            <div class="faq-grid" role="list">
+                <article class="faq-card" role="listitem">
+                    <div class="faq-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+                    </div>
+                    <h4>Quanto tempo dura a demonstração?</h4>
+                    <p>A demo dura cerca de 45 minutos e é totalmente personalizada para o perfil da sua propriedade.</p>
+                </article>
+                <article class="faq-card" role="listitem">
+                    <div class="faq-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                    </div>
+                    <h4>O sistema funciona no celular?</h4>
+                    <p>Sim! A plataforma é 100% responsiva e conta com aplicativo para Android e iOS.</p>
+                </article>
+                <article class="faq-card" role="listitem">
+                    <div class="faq-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                    </div>
+                    <h4>Meus dados ficam seguros?</h4>
+                    <p>Toda a infraestrutura segue LGPD, com criptografia end-to-end e backups diários em nuvem.</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        const toggle = document.getElementById('navToggle');
+        const navLinks = document.getElementById('navLinks');
+        toggle.addEventListener('click', () => {
+            const open = navLinks.classList.toggle('nav-open');
+            toggle.setAttribute('aria-expanded', open);
+            toggle.classList.toggle('is-active', open);
+        });
+        navLinks.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('nav-open');
+                toggle.setAttribute('aria-expanded', 'false');
+                toggle.classList.remove('is-active');
+            });
+        });
+
+        const nav = document.querySelector('.nav-container');
+        window.addEventListener('scroll', () => {
+            nav.classList.toggle('scrolled', window.scrollY > 40);
+        }, { passive: true });
+
+        const telInput = document.getElementById('telefone');
+        telInput.addEventListener('input', () => {
+            let v = telInput.value.replace(/\D/g, '').slice(0, 11);
+            if (v.length > 10) v = v.replace(/(\d{2})(\d{5})(\d{4})/, '($1) $2-$3');
+            else if (v.length > 6) v = v.replace(/(\d{2})(\d{4})(\d{0,4})/, '($1) $2-$3');
+            else if (v.length > 2) v = v.replace(/(\d{2})(\d{0,5})/, '($1) $2');
+            telInput.value = v;
+        });
+
+        const form = document.getElementById('contactForm');
+        const successBox = document.getElementById('formSuccess');
+        const submitBtn = document.getElementById('submitBtn');
+
+        function showError(fieldId, message) {
+            document.getElementById(fieldId + 'Error').textContent = message;
+            document.getElementById(fieldId).classList.add('is-invalid');
+        }
+        function clearErrors() {
+            document.querySelectorAll('.field-error').forEach(el => el.textContent = '');
+            document.querySelectorAll('.is-invalid').forEach(el => el.classList.remove('is-invalid'));
+        }
+
+        form.addEventListener('submit', async e => {
+            e.preventDefault();
+            clearErrors();
+            let valid = true;
+            const nome = document.getElementById('nome').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const assunto = document.getElementById('assunto').value;
+            const mensagem = document.getElementById('mensagem').value.trim();
+            const lgpd = document.getElementById('lgpd').checked;
+            if (!nome) { showError('nome', 'Por favor, informe seu nome.'); valid = false; }
+            if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { showError('email', 'Informe um e-mail válido.'); valid = false; }
+            if (!assunto) { showError('assunto', 'Selecione um assunto.'); valid = false; }
+            if (!mensagem) { showError('mensagem', 'Escreva uma mensagem.'); valid = false; }
+            if (!valid) return;
+            submitBtn.disabled = true;
+            submitBtn.classList.add('loading');
+            await new Promise(r => setTimeout(r, 1800));
+            form.hidden = true;
+            successBox.hidden = false;
+            successBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        });
+
+        const observer = new IntersectionObserver(entries => {
+            entries.forEach(entry => {
+                if (!entry.isIntersecting) return;
+                entry.target.classList.add('in-view');
+                observer.unobserve(entry.target);
+            });
+        }, { threshold: 0.15 });
+
+        document.querySelectorAll('.channel-item, .faq-card, .hours-card, .contact-form-wrap').forEach(el => observer.observe(el));
+    </script>
+</body>
+</html>

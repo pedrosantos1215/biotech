@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biotech | Gestão Inteligente de Agronegócios</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="layout.css">
+</head>
+<body>
+    <header role="banner">
+        <nav class="nav-container" aria-label="Navegação principal">
+            <a href="layout.html" class="logo" aria-label="Biotech — Ir para o início">
+                <img src="logo2 (1).png" alt="Logotipo Biotech">
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-controls="navLinks" aria-expanded="false" aria-label="Abrir menu de navegação">
+                <span class="hamburger-bar"></span>
+                <span class="hamburger-bar"></span>
+                <span class="hamburger-bar"></span>
+            </button>
+            <div class="nav-links" id="navLinks">
+                <a href="layout.html">Início</a>
+                <a href="login.php">Login</a>
+                <a href="#servicos">Soluções</a>
+                <a href="sobre.html">Sobre</a>
+                <a href="cadastro.php">Cadastre-se</a>
+                <a href="contato.html" class="btn-contato" aria-label="Fale conosco por WhatsApp ou e-mail">Fale Conosco</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="inicio" class="hero-section" aria-labelledby="heroHeading">
+            <div class="hero-content">
+                <span class="hero-label" aria-hidden="true">Plataforma ERP — BioTech</span>
+                <h1 id="heroHeading">O Futuro da<br><em>Gestão Agrícola</em><br>é Digital</h1>
+                <p>Otimize sua produção com dados precisos e gestão estratégica de ponta a ponta — da semente ao relatório financeiro.</p>
+                <div class="hero-cta-group">
+                    <a href="cadastro.php" class="btn-main" aria-label="Cadastre-se na Biotech">
+                        Cadastre-se
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                    </a>
+                    <a href="#kpis" class="btn-ghost" aria-label="Ver indicadores de desempenho">Ver Indicadores</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="kpis" class="kpi-section" aria-labelledby="kpiHeading">
+            <h2 id="kpiHeading" class="sr-only">Indicadores de Desempenho</h2>
+            <div class="kpi-grid">
+                <article class="kpi-card kpi-emerald" aria-label="Produtividade média: aumento de 34%">
+                    <div class="kpi-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2a10 10 0 1 1 0 20A10 10 0 0 1 12 2z"/><path d="M12 6v6l4 2"/></svg>
+                    </div>
+                    <div class="kpi-data">
+                        <span class="kpi-value">34%</span>
+                        <span class="kpi-label">Ganho de Produtividade</span>
+                    </div>
+                </article>
+                <article class="kpi-card kpi-amber" aria-label="Redução de desperdícios: 28%">
+                    <div class="kpi-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 3h18v18H3z"/><path d="M3 9h18M9 21V9"/></svg>
+                    </div>
+                    <div class="kpi-data">
+                        <span class="kpi-value">28%</span>
+                        <span class="kpi-label">Redução de Desperdícios</span>
+                    </div>
+                </article>
+                <article class="kpi-card kpi-amber" aria-label="Suporte disponível 24 horas por dia, 7 dias por semana">
+                    <div class="kpi-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 0 1-2.18 2A19.79 19.79 0 0 1 2.09 4.18 2 2 0 0 1 4.07 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    </div>
+                    <div class="kpi-data">
+                        <span class="kpi-value">24/7</span>
+                        <span class="kpi-label">Suporte Especializado</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="servicos" class="services-section" aria-labelledby="servicesHeading">
+            <header class="section-header">
+                <span class="section-tag" aria-hidden="true">O QUE OFERECEMOS</span>
+                <h2 id="servicesHeading">Nossas Soluções</h2>
+                <div class="section-underline" aria-hidden="true"></div>
+                <p class="section-subtitle">Três pilares tecnológicos para transformar a gestão da sua propriedade em vantagem competitiva real.</p>
+            </header>
+            <div class="services-grid">
+                <article class="service-card" aria-labelledby="svcTitle1">
+                    <div class="card-icon-wrap" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+                    </div>
+                    <h3 id="svcTitle1">Análise de Dados</h3>
+                    <p>Monitoramento em tempo real da safra para decisões baseadas em números precisos — não em suposições.</p>
+                    <a href="contato.html" class="card-link" aria-label="Saiba mais sobre Análise de Dados">Saiba mais →</a>
+                </article>
+                <article class="service-card service-card--featured" aria-labelledby="svcTitle2">
+                    <div class="card-icon-wrap" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                    </div>
+                    <h3 id="svcTitle2">Gestão Financeira</h3>
+                    <p>Controle total de custos operacionais, insumos e fluxo de caixa com dashboards em tempo real.</p>
+                    <a href="#contato" class="card-link" aria-label="Saiba mais sobre Gestão Financeira">Saiba mais →</a>
+                </article>
+                <article class="service-card" aria-labelledby="svcTitle3">
+                    <div class="card-icon-wrap" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                    </div>
+                    <h3 id="svcTitle3">Sustentabilidade</h3>
+                    <p>Estratégias ESG integradas para maximizar a produção respeitando as normas ambientais e o futuro do planeta.</p>
+                    <a href="#contato" class="card-link" aria-label="Saiba mais sobre Sustentabilidade">Saiba mais →</a>
+                </article>
+            </div>
+        </section>
+
+        <section id="contato" class="cta-section" aria-labelledby="ctaHeading">
+            <div class="cta-content">
+                <span class="section-tag light" aria-hidden="true">PRONTO PARA COMEÇAR?</span>
+                <h2 id="ctaHeading">Transforme sua Propriedade em um Negócio de Dados</h2>
+                <p>Agende uma demonstração gratuita e veja como a Biotech pode aumentar seus resultados em até 34% na primeira safra.</p>
+                <a href="contato.html" class="btn-main btn-main--light" aria-label="Agendar demonstração gratuita da Biotech">
+                    Agendar Demonstração Gratuita
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        const toggle = document.getElementById('navToggle');
+        const navLinks = document.getElementById('navLinks');
+
+        toggle.addEventListener('click', () => {
+            const open = navLinks.classList.toggle('nav-open');
+            toggle.setAttribute('aria-expanded', open);
+            toggle.classList.toggle('is-active', open);
+        });
+
+        navLinks.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('nav-open');
+                toggle.setAttribute('aria-expanded', 'false');
+                toggle.classList.remove('is-active');
+            });
+        });
+    </script>
+</body>
+</html>

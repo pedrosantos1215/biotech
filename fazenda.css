@@ -1,0 +1,463 @@
+:root {
+    --bg: #061309;
+    --sidebar: #0a1b0f;
+    --card: #0f2414;
+    --border: rgba(126, 217, 87, .25);
+    --accent: #7ed957;
+    --text: #eef7ec;
+    --muted: #7f9f83;
+    --danger: #ff6969;
+    --warning: #ffd166;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Outfit', sans-serif;
+}
+
+/* Sidebar */
+.sidebar {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 240px;
+    height: 100vh;
+    background: var(--sidebar);
+    border-right: 1px solid var(--border);
+    padding-top: 30px;
+}
+
+.logo {
+    padding: 0 25px 30px;
+}
+
+.logo img {
+    width: 115px;
+    filter: brightness(0) invert(1);
+}
+
+.nav-item {
+    display: flex;
+    gap: 10px;
+    padding: 14px 28px;
+    color: var(--muted);
+    text-decoration: none;
+}
+
+.nav-item:hover,
+.nav-item.active {
+    background: #122d19;
+    color: var(--accent);
+    border-left: 3px solid var(--accent);
+}
+
+/* Conteúdo principal */
+.main {
+    margin-left: 240px;
+    padding: 38px 50px;
+}
+
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 32px;
+}
+
+.greeting {
+    color: var(--muted);
+    font-size: 12px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.page-title {
+    font-size: 34px;
+    font-weight: 800;
+}
+
+.page-title span {
+    color: var(--accent);
+}
+
+.header-actions {
+    display: flex;
+    gap: 10px;
+}
+
+/* Botões */
+.btn {
+    padding: 12px 20px;
+    border-radius: 10px;
+    border: 0;
+    cursor: pointer;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.btn-primary {
+    background: var(--accent);
+    color: #061309;
+}
+
+.btn-outline,
+.btn-logout {
+    background: transparent;
+    border: 1px solid var(--border);
+    color: var(--text);
+}
+
+.btn-logout:hover {
+    color: var(--danger);
+    border-color: var(--danger);
+}
+
+/* Banner da fazenda */
+.farm-banner {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 25px;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    margin-bottom: 28px;
+}
+
+.farm-icon {
+    font-size: 36px;
+}
+
+.farm-banner h2 {
+    font-size: 22px;
+    margin-bottom: 8px;
+}
+
+.farm-meta {
+    display: flex;
+    gap: 18px;
+    flex-wrap: wrap;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.badge-status {
+    color: var(--accent);
+    font-size: 13px;
+}
+
+/* Cards */
+.section-label {
+    color: var(--muted);
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 5fr));
+    gap: 16px;
+    margin-bottom: 28px;
+}
+
+.stat-card,
+.card,
+.card-info,
+.finance-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 22px;
+}
+
+.stat-label,
+.card-label,
+.finance-label {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.stat-value,
+.card-value,
+.finance-value {
+    margin-top: 8px;
+    font-size: 28px;
+    font-weight: 800;
+}
+
+.stat-change,
+.card-desc {
+    color: var(--accent);
+    font-size: 13px;
+    margin-top: 6px;
+}
+
+/* Grids */
+.dashboard-grid,
+.two-col,
+.grid,
+.finance-grid,
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 18px;
+    margin-bottom: 28px;
+}
+
+.card-title {
+    font-size: 18px;
+    font-weight: 800;
+    margin-bottom: 18px;
+}
+
+/* Linhas internas */
+.row,
+.finance-row,
+.culture-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--border);
+    padding: 13px 0;
+}
+
+.row:last-child,
+.finance-row:last-child,
+.culture-row:last-child {
+    border-bottom: none;
+}
+
+small,
+.analysis {
+    color: var(--muted);
+}
+
+/* Tabela */
+.table,
+.finance-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.table th,
+.table td,
+.finance-table th,
+.finance-table td {
+    padding: 14px;
+    border-bottom: 1px solid var(--border);
+    text-align: left;
+}
+
+.table th,
+.finance-table th {
+    color: var(--accent);
+    text-transform: uppercase;
+    font-size: 13px;
+}
+
+/* Status */
+.badge,
+.status-ok,
+.status-warn,
+.status-alert,
+.receita,
+.despesa,
+.pendente,
+.pago,
+.atrasado,
+.ok,
+.alerta,
+.vencido {
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.status-ok,
+.receita,
+.pago,
+.ok {
+    background: rgba(126, 217, 87, .15);
+    color: var(--accent);
+}
+
+.status-warn,
+.pendente,
+.alerta {
+    background: rgba(255, 209, 102, .15);
+    color: var(--warning);
+}
+
+.status-alert,
+.despesa,
+.atrasado,
+.vencido {
+    background: rgba(255, 105, 105, .15);
+    color: var(--danger);
+}
+
+/* Modal */
+.modal,
+.modal-cultura,
+.modal-financeiro {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, .75);
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+}
+
+.modal-box,
+.modal-box-financeiro {
+    width: 430px;
+    max-width: 90%;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 22px;
+    padding: 28px;
+}
+
+.modal-box h2,
+.modal-box-financeiro h2 {
+    color: var(--accent);
+    margin-bottom: 18px;
+}
+
+.modal-box input,
+.modal-box select,
+.modal-box textarea,
+.modal-box-financeiro input,
+.modal-box-financeiro select,
+.modal-box-financeiro textarea {
+    width: 100%;
+    padding: 13px;
+    margin: 8px 0 15px;
+    border-radius: 10px;
+    border: 0;
+    outline: none;
+}
+
+.acoes,
+.modal-actions,
+.actions {
+    display: flex;
+    gap: 10px;
+}
+
+.acoes button,
+.modal-actions button,
+.action-btn {
+    flex: 1;
+    padding: 12px;
+    border-radius: 10px;
+    border: 0;
+    cursor: pointer;
+}
+
+.btn-salvar,
+.acoes button:first-child {
+    background: var(--accent);
+    color: #061309;
+    font-weight: 800;
+}
+
+.btn-cancelar,
+.acoes button:last-child {
+    background: #26352a;
+    color: white;
+}
+
+/* Barra de progresso */
+.progress {
+    width: 100%;
+    height: 8px;
+    background: #122d19;
+    border-radius: 20px;
+    margin-top: 18px;
+    overflow: hidden;
+}
+
+.progress div {
+    height: 100%;
+    background: var(--accent);
+}
+
+/* Responsivo */
+@media (max-width: 800px) {
+    .sidebar {
+        display: none;
+    }
+
+    .main {
+        margin-left: 0;
+        padding: 25px;
+    }
+
+    .page-header {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .farm-banner {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .header-actions {
+        flex-wrap: wrap;
+    }
+}
+.sidebar {
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar nav {
+    flex: 1;
+}
+
+.sidebar-footer {
+    padding: 25px;
+    border-top: 1px solid rgba(126,217,87,.2);
+}
+
+.user-chip {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.avatar {
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    background: #67c23a;
+    color: #061309;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+}
+
+.user-name {
+    color: #eef7ec;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.user-role {
+    color: #7f9f83;
+    font-size: 13px;
+}
